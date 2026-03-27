@@ -1,0 +1,26 @@
+# Raw extraction (too large to commit)
+ptrade_raw.json
+
+# Temp scripts
+_get_gh_token.*
+_gh_*.txt
+_gh_*.ps1
+fetch_market.py
+get_stock.py
+search_ai*.py
+lianliankan.html
+mud_wuxia.py
+publish-to-github.sh
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Agent workspace files
+.clawhub/
+.openclaw/
+human-story-writer.skill/
+mud-adventure.skill/
+human-story-writer-repo/
+openclaw_social_content.md
